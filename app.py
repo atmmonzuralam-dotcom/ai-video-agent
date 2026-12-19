@@ -3,7 +3,10 @@ import google.generativeai as genai
 import requests
 import edge_tts
 import asyncio
-from moviepy.editor import ImageClip, AudioFileClip, concatenate_videoclips
+try:
+    from moviepy.editor import ImageClip, AudioFileClip, concatenate_videoclips
+except (ImportError, ModuleNotFoundError):
+    from moviepy import ImageClip, AudioFileClip, concatenate_videoclips
 import os
 import re
 
