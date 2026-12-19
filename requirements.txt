@@ -4,3 +4,4 @@ requests
 edge-tts
 moviepy>=2.0.0
 pillow
+numpy
